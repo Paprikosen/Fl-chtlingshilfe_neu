@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guide für Geflüchtete in Morsbach</title>
+    <meta name="theme-color" content="#3F72AF">
+    <!-- Preview: keep out of search engines until the content is checked and the imprint is complete -->
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="topbar">
+        <img src="../LogoMorsbach.png" alt="Gemeinde Morsbach" class="logo" width="48" height="48">
+        <button type="button" id="change-lang" class="link-btn" hidden></button>
+    </header>
+
+    <main>
+        <div id="progress" class="progress" hidden>
+            <span class="dot"></span><span class="dot"></span>
+            <span id="progress-text" class="progress-text"></span>
+        </div>
+
+        <section id="step-lang" class="step" hidden>
+            <h1 tabindex="-1"><span>Sprache wählen</span> · <span lang="uk">Оберіть мову</span> · <span lang="en">Choose your language</span> · <span lang="ar" dir="rtl">اختر اللغة</span></h1>
+            <div id="lang-list" class="choice-list"></div>
+        </section>
+
+        <section id="step-group" class="step" hidden>
+            <h1 id="group-heading" tabindex="-1"></h1>
+            <p id="group-explain" class="lead"></p>
+            <div id="group-list" class="choice-list"></div>
+            <div class="explainer">
+                <p id="explainer-label" class="explainer-label"></p>
+                <div id="group-explainer"></div>
+            </div>
+        </section>
+
+        <section id="step-content" class="step" hidden>
+            <h1 id="site-title" tabindex="-1"></h1>
+            <p id="welcome" class="lead"></p>
+            <div id="welcome-toggle"></div>
+            <div class="selection-row">
+                <p id="selection" class="selection"></p>
+                <button type="button" id="change-group" class="link-btn"></button>
+            </div>
+            <!-- The link sits behind the note on purpose: joining shows the phone number to others. -->
+            <details id="whatsapp-box" class="whatsapp-box">
+                <summary><span id="whatsapp-title"></span></summary>
+                <div class="topic-body">
+                    <p id="whatsapp-note"></p>
+                    <a id="whatsapp-link" class="whatsapp" href="https://chat.whatsapp.com/Js5TAunym40L8htz6Kn47g" target="_blank" rel="noopener"></a>
+                </div>
+            </details>
+            <h2 id="steps-heading"></h2>
+            <div id="topics"></div>
+            <h2 id="info-heading"></h2>
+            <div id="info-topics"></div>
+        </section>
+
+        <!-- Without the texts we do not know the language yet, so these two say it in all of them. -->
+        <div id="error" class="error" hidden>
+            <p lang="de">Der Inhalt konnte nicht geladen werden.</p>
+            <p lang="uk">Не вдалося завантажити вміст.</p>
+            <p lang="en">The content could not be loaded.</p>
+            <p lang="ar" dir="rtl">تعذر تحميل المحتوى.</p>
+            <button type="button" class="link-btn" onclick="location.reload()">Neu laden · Оновити · Reload · إعادة التحميل</button>
+        </div>
+        <noscript>
+            <div class="error">
+                <p lang="de">Bitte aktivieren Sie JavaScript.</p>
+                <p lang="uk">Будь ласка, увімкніть JavaScript.</p>
+                <p lang="en">Please enable JavaScript.</p>
+                <p lang="ar" dir="rtl">يرجى تفعيل JavaScript.</p>
+            </div>
+        </noscript>
+    </main>
+
+    <footer><a href="impressum.html" id="imprint"></a></footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

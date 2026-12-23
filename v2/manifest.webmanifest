@@ -1,0 +1,12 @@
+{
+  "name": "Guide für Geflüchtete in Morsbach",
+  "short_name": "Guide Morsbach",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F4FAFB",
+  "theme_color": "#3F72AF",
+  "icons": [
+    { "src": "../LogoMorsbach.png", "sizes": "374x374", "type": "image/png", "purpose": "any" }
+  ]
+}

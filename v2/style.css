@@ -1,0 +1,338 @@
+/* Noto Sans (SIL OFL, see fonts/OFL.txt), hosted here so no visitor data goes to a font service.
+   The browser only downloads the files whose characters a page really uses. */
+@font-face {
+    font-family: 'Noto Sans'; font-weight: 400; font-display: swap;
+    src: url(fonts/noto-sans-latin-400.woff2) format('woff2');
+    unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+    font-family: 'Noto Sans'; font-weight: 700; font-display: swap;
+    src: url(fonts/noto-sans-latin-700.woff2) format('woff2');
+    unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+    font-family: 'Noto Sans'; font-weight: 400; font-display: swap;
+    src: url(fonts/noto-sans-latin-ext-400.woff2) format('woff2');
+    unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+    font-family: 'Noto Sans'; font-weight: 700; font-display: swap;
+    src: url(fonts/noto-sans-latin-ext-700.woff2) format('woff2');
+    unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+    font-family: 'Noto Sans'; font-weight: 400; font-display: swap;
+    src: url(fonts/noto-sans-cyrillic-400.woff2) format('woff2');
+    unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;
+}
+@font-face {
+    font-family: 'Noto Sans'; font-weight: 700; font-display: swap;
+    src: url(fonts/noto-sans-cyrillic-700.woff2) format('woff2');
+    unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;
+}
+@font-face {
+    font-family: 'Noto Sans Arabic'; font-weight: 400; font-display: swap;
+    src: url(fonts/noto-sans-arabic-400.woff2) format('woff2');
+    unicode-range: U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC;
+}
+@font-face {
+    font-family: 'Noto Sans Arabic'; font-weight: 700; font-display: swap;
+    src: url(fonts/noto-sans-arabic-700.woff2) format('woff2');
+    unicode-range: U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC;
+}
+
+/* Colours have one job each:
+   blue = navigation, choices and links, green = actions (only the WhatsApp button),
+   everything else is neutral. Text/background pairs are at least 4.5:1. */
+:root {
+    --darkblue: #3F72AF;     /* fills and borders */
+    --blue-text: #2F5F96;    /* links and small blue text on white */
+    --white: #F4FAFB;
+    --green: #4B7A21;        /* action buttons, white text on it */
+    --text: #1d2a38;
+    --muted: #46586b;
+    --line: #7f9bb5;         /* borders of interactive boxes, 3:1 on white */
+    --radius: 12px;
+    --tap: 3rem;             /* minimum height of anything clickable */
+}
+
+* { box-sizing: border-box; }
+
+html { font-size: 112.5%; }
+
+body {
+    margin: 0;
+    background: var(--white);
+    color: var(--text);
+    /* One stack for all languages, so mixed texts (German terms in Arabic) stay consistent */
+    font-family: 'Noto Sans', 'Noto Sans Arabic', sans-serif;
+    line-height: 1.5;
+    /* Long German words must not push the layout wider than a small phone */
+    overflow-wrap: break-word;
+    hyphens: auto;
+}
+
+/* Arabic needs a little more line height */
+html[lang="ar"] body { line-height: 1.8; }
+
+h1, h2 { line-height: 1.25; }
+h1 { font-size: 1.5rem; margin: 1.5rem 0 1rem; }
+h2 { font-size: 1.25rem; margin: 2rem 0 1rem; }
+#step-lang h1 { text-align: center; }
+
+a { color: var(--blue-text); }
+
+/* Visible keyboard focus everywhere */
+:focus-visible { outline: 3px solid var(--text); outline-offset: 2px; }
+
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.75rem 1rem;
+    background: #fff;
+    border-bottom: 1px solid #dbe6ee;
+}
+.logo { height: 48px; width: auto; flex: none; }
+.link-btn[hidden] { display: none; }
+
+main { max-width: 760px; margin: 0 auto; padding: 0 0.75rem 2rem; }
+
+.lead { font-size: 1.05rem; }
+
+/* Language and group choice */
+.choice-list { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.75rem; margin-top: 1.25rem; }
+
+.progress {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-top: 1.25rem;
+}
+.progress[hidden] { display: none; }
+.dot { width: 2.5rem; height: 0.4rem; border-radius: 999px; background: #b4c5d6; }
+.dot.done { background: var(--darkblue); }
+.progress-text { margin-inline-start: 0.5rem; font-weight: 700; color: var(--blue-text); }
+
+.choice {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    min-height: 3.75rem;
+    width: 100%;
+    padding: 1rem 1.25rem;
+    border: 2px solid var(--darkblue);
+    border-radius: var(--radius);
+    background: #fff;
+    color: var(--text);
+    font: inherit;
+    text-align: start;
+    cursor: pointer;
+}
+/* Hover only on devices with a mouse: on phones it would stay stuck after a tap */
+.choice:focus-visible { background: var(--blue-text); color: #fff; }
+@media (hover: hover) {
+    .choice:hover { background: var(--blue-text); color: #fff; }
+    .choice:hover .choice-icon, .choice:hover small { color: #fff; }
+}
+.choice-icon {
+    flex: none;
+    width: 2.6rem;
+    height: 2.6rem;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    color: var(--blue-text);
+}
+.choice:focus-visible .choice-icon { color: #fff; }
+.choice-text { min-width: 0; }
+.choice strong { display: block; font-size: 1.1rem; }
+.choice small { display: block; color: var(--muted); }
+.choice:focus-visible small { color: #fff; }
+
+.link-btn {
+    min-height: var(--tap);
+    padding: 0 0.5rem;
+    background: none;
+    border: 0;
+    color: var(--blue-text);
+    font: inherit;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+/* The chosen status, with the button to change it right next to it */
+.selection-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; column-gap: 1rem; }
+.selection { margin: 0; font-weight: 700; color: var(--blue-text); }
+.selection-row .link-btn { padding: 0; }
+
+.whatsapp-box { margin-top: 1rem; }
+
+/* Explanations below the status cards ("section": "explainer" in topics.json) */
+.explainer { margin-top: 1.75rem; }
+.explainer-label {
+    margin: 0 0 0.4rem;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
+.explainer-label[hidden] { display: none; }
+html[lang="ar"] .explainer-label { text-transform: none; letter-spacing: 0; }
+
+/* Scheme "who pays": one card per path, document -> office */
+.paths { list-style: none; padding: 0; margin: 1rem 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.6rem; }
+.path { border: 1px solid #c9d6e2; border-radius: 10px; padding: 0.7rem 0.8rem; background: var(--white); }
+.path-if { display: block; font-weight: 700; }
+.path-cond { display: block; color: var(--muted); font-size: 0.92rem; }
+.path-to {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-top: 0.5rem;
+    padding-top: 0.5rem;
+    border-top: 1px dashed #c9d6e2;
+}
+.path-arrow {
+    flex: none; width: 1.1rem; height: 1.1rem;
+    fill: none; stroke: var(--blue-text); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round;
+}
+[dir="rtl"] .path-arrow { transform: scaleX(-1); }
+.office-icon {
+    flex: none; width: 2.2rem; height: 2.2rem;
+    fill: none; stroke: var(--blue-text); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round;
+}
+.path-office { min-width: 0; }
+.path-office strong { display: block; color: var(--blue-text); }
+.path-office small { display: block; color: var(--muted); }
+
+.callout {
+    border-inline-start: 4px solid var(--darkblue);
+    background: #eef4f9;
+    padding: 0.6rem 0.8rem;
+    border-radius: 0 8px 8px 0;
+}
+[dir="rtl"] .callout { border-radius: 8px 0 0 8px; }
+.callout.unsure { border-color: #b07a00; background: #fff8e6; }
+
+.back-link { display: inline-flex; align-items: center; min-height: var(--tap); }
+
+.whatsapp {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: fit-content;
+    min-height: var(--tap);
+    margin: 1rem auto;
+    padding: 0.6rem 1.5rem;
+    background: var(--green);
+    color: #fff;
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+/* Topics */
+details {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    margin-bottom: 0.5rem;
+}
+
+/* Sub-topics are not cards inside cards: they fill the parent's width,
+   separated by a thin line, and are indented a little. */
+.topic-body > details {
+    margin: 0 -1rem;
+    border: 0;
+    border-top: 1px solid #c9d6e2;
+    border-radius: 0;
+    background: none;
+}
+.topic-body > details > summary { min-height: var(--tap); padding-inline-start: 1.75rem; }
+.topic-body > details > .topic-body { padding-inline-start: 1.75rem; }
+
+summary {
+    list-style: none;
+    min-height: 3.25rem;
+    padding: 0.5rem 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+summary::-webkit-details-marker { display: none; }
+
+/* Arrow rotates; in RTL it points the other way */
+summary::before {
+    content: "";
+    flex: none;
+    width: 0.55rem;
+    height: 0.55rem;
+    border-inline-end: 3px solid var(--blue-text);
+    border-bottom: 3px solid var(--blue-text);
+    transform: rotate(-45deg);
+    transition: transform 0.15s;
+}
+details[open] > summary::before { transform: rotate(45deg); }
+/* RTL: the corner sits on the left, so closed points left and open points down */
+[dir="rtl"] summary::before { transform: rotate(45deg); }
+[dir="rtl"] details[open] > summary::before { transform: rotate(-45deg); }
+
+.topic-body { padding: 0 1rem 0.75rem; }
+.topic-body p:first-child { margin-top: 0; }
+.topic-body p:last-child { margin-bottom: 0; }
+
+.fallback-note {
+    font-size: 0.85rem;
+    padding: 0.4rem 0.7rem;
+    background: #fff4d6;
+    border-radius: 8px;
+}
+
+/* Translated text only gets a thin marker line, nothing else changes, so the layout stays calm.
+   Physical left/right on purpose: the element itself switches direction when it shows German. */
+.translatable {
+    border-left: 3px solid transparent;
+    padding-left: 0.55rem;
+}
+[dir="rtl"] .translatable {
+    border-left: 0;
+    padding-left: 0;
+    border-right: 3px solid transparent;
+    padding-right: 0.55rem;
+}
+.translatable.is-german { border-color: var(--darkblue); }
+/* The welcome text stays in line with the title: its marker sits in the page margin */
+.lead.translatable { margin-left: calc(-0.55rem - 3px); }
+[dir="rtl"] .lead.translatable { margin-left: 0; margin-right: calc(-0.55rem - 3px); }
+
+#welcome { margin-bottom: 0; }
+.german-toggle { padding: 0; }
+.topic-body .german-toggle { margin-inline-start: calc(0.55rem + 3px); }
+
+.error { color: #b00020; text-align: center; }
+
+/* Headings only get focus from the script, for screen readers; they are not controls */
+h1:focus { outline: none; }
+
+footer { text-align: center; padding: 1.5rem; }
+footer a { display: inline-flex; align-items: center; min-height: var(--tap); padding: 0 0.75rem; }
+
+/* Small phones: less padding, so long German words fit on one line */
+@media (max-width: 400px) {
+    .choice { gap: 0.6rem; padding: 0.75rem; }
+    .choice-icon { width: 2rem; height: 2rem; }
+    .choice strong { font-size: 1.05rem; }
+}
+
+@media (min-width: 700px) {
+    html { font-size: 125%; }
+    .choice-list.langs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

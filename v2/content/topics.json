@@ -1,0 +1,514 @@
+{
+  "groups": [
+    {
+      "id": "ukraine",
+      "title": { "de": "Aufenthalts\u00ADerlaubnis §\u00A024 (Ukraine)", "uk": "Дозвіл на проживання §\u00A024 (Україна)", "en": "Residence permit §\u00A024 (Ukraine)", "ar": "تصريح الإقامة §\u00A024 (أوكرانيا)" },
+      "hint":  { "de": "Vorübergehender Schutz für Geflüchtete aus der Ukraine", "uk": "Тимчасовий захист для біженців з України", "en": "Temporary protection for refugees from Ukraine", "ar": "حماية مؤقتة للاجئين من أوكرانيا" }
+    },
+    {
+      "id": "asyl",
+      "title": { "de": "Aufenthalts\u00ADgestattung (Asylverfahren läuft)", "uk": "Дозвіл на перебування (триває розгляд заяви про притулок)", "en": "Residence permission (asylum procedure ongoing)", "ar": "إذن الإقامة (إجراءات اللجوء جارية)" },
+      "hint":  { "de": "Auf dem Dokument steht „Aufenthaltsgestattung“", "uk": "У документі написано «Aufenthaltsgestattung»", "en": "Your document says “Aufenthaltsgestattung”", "ar": "مكتوب في وثيقتك «Aufenthaltsgestattung»" }
+    },
+    {
+      "id": "duldung",
+      "title": { "de": "Duldung", "uk": "Duldung (відстрочка депортації)", "en": "Duldung (toleration status)", "ar": "Duldung (السماح المؤقت بالبقاء)" },
+      "hint":  { "de": "Auf dem Dokument steht „Duldung“", "uk": "У документі написано «Duldung»", "en": "Your document says “Duldung”", "ar": "مكتوب في وثيقتك «Duldung»" }
+    },
+    {
+      "id": "erlaubnis",
+      "title": { "de": "Anerkannt / Aufenthalts\u00ADerlaubnis", "uk": "Визнаний / дозвіл на проживання", "en": "Recognised / residence permit", "ar": "معترف به / تصريح إقامة" },
+      "hint":  { "de": "Asyl oder Schutz wurde anerkannt, Sie haben eine Aufenthaltserlaubnis", "uk": "Притулок або захист визнано, у вас є дозвіл на проживання", "en": "Asylum or protection was granted and you hold a residence permit", "ar": "تم الاعتراف بلجوئك أو بحمايتك ولديك تصريح إقامة" }
+    },
+    {
+      "id": "unsure",
+      "title": { "de": "Ich weiß es nicht / habe noch kein Dokument", "uk": "Я не знаю / у мене ще немає документа", "en": "I don’t know / I don’t have a document yet", "ar": "لا أعرف / ليس لدي وثيقة بعد" },
+      "hint":  { "de": "Dann zeigen wir Ihnen alle Themen", "uk": "Тоді ми покажемо всі теми", "en": "Then we will show you all topics", "ar": "سنعرض لك كل المواضيع" }
+    }
+  ],
+
+  "topics": [
+    {
+      "id": "sozialleistungen-system",
+      "section": "explainer",
+      "groups": ["all"],
+      "title": { "de": "Wer zahlt was? Sozialleistungen kurz erklärt", "uk": "Хто що виплачує? Коротко про соціальні виплати", "en": "Who pays what? Social benefits explained briefly", "ar": "من يدفع ماذا؟ شرح مختصر للمساعدات الاجتماعية" },
+      "bodyFile": "content/topics/sozialleistungen-system.{lang}.html",
+      "children": [
+        {
+          "id": "sozialleistungen-vorrangig",
+          "groups": ["all"],
+          "title": { "de": "Erst andere Hilfen beantragen", "uk": "Спочатку подайте заяву на інші виплати", "en": "Apply for other benefits first", "ar": "قدّم أولاً طلبات المساعدات الأخرى" },
+          "bodyFile": "content/topics/sozialleistungen-vorrangig.{lang}.html"
+        },
+        {
+          "id": "sozialleistungen-woerter",
+          "groups": ["all"],
+          "title": { "de": "Wörter erklärt", "uk": "Пояснення слів", "en": "Words explained", "ar": "شرح الكلمات" },
+          "bodyFile": "content/topics/sozialleistungen-woerter.{lang}.html"
+        }
+      ]
+    },
+    {
+      "id": "wohnsitz-anmelden",
+      "groups": ["all"],
+      "title": { "de": "Den Wohnsitz anmelden", "uk": "Зареєструвати місце проживання", "en": "Register your address", "ar": "تسجيل مكان الإقامة" },
+      "children": [
+        {
+          "id": "wohnsitz-untergebracht",
+          "groups": ["all"],
+          "title": { "de": "Ich wurde von der Gemeinde Morsbach untergebracht", "uk": "Мене розмістив муніципалітет Морсбах", "en": "I was housed by the municipality of Morsbach", "ar": "تم إسكاني من قبل بلدية مورسباخ" },
+          "body": {
+            "de": "<p>Dann müssen Sie nichts tun. Wir melden Sie direkt bei uns an.</p><p>Wenn Sie eine Meldebescheinigung benötigen, bekommen Sie diese während der Öffnungszeiten im Bürgerbüro in der Gemeindeverwaltung Morsbach.</p>",
+            "uk": "<p>Тоді вам не потрібно нічого робити. Ми зареєструємо вас безпосередньо у нас.</p><p>Якщо вам потрібне свідоцтво про реєстрацію, ви можете отримати його в години роботи в офісі громадян муніципальної адміністрації Морсбах.</p>",
+            "en": "<p>Then you do not need to do anything. We will register you directly.</p><p>If you need a registration certificate (Meldebescheinigung), you can get it during opening hours at the citizens’ office (Bürgerbüro) in the Morsbach municipal administration.</p>",
+            "ar": "<p>في هذه الحالة لا تحتاج إلى فعل أي شيء. سنقوم بتسجيلك مباشرة لدينا.</p><p>إذا كنت بحاجة إلى شهادة تسجيل (Meldebescheinigung)، يمكنك الحصول عليها خلال ساعات الدوام في مكتب المواطنين (Bürgerbüro) في إدارة بلدية مورسباخ.</p>"
+          }
+        },
+        {
+          "id": "wohnsitz-privat",
+          "groups": ["all"],
+          "title": { "de": "Ich bin privat untergekommen / Ich habe eine Unterkunft gemietet", "uk": "Я проживаю приватно / орендую житло", "en": "I am staying privately / I have rented accommodation", "ar": "أقيم بشكل خاص / استأجرت مسكناً" },
+          "bodyFile": "content/topics/wohnsitz-privat.{lang}.html"
+        }
+      ]
+    },
+    {
+      "id": "briefkasten",
+      "groups": ["all"],
+      "title": { "de": "Ihren Namen auf den Briefkasten schreiben", "uk": "Написати своє ім'я на поштовій скриньці", "en": "Put your name on the letterbox", "ar": "كتابة اسمك على صندوق البريد" },
+      "body": {
+        "de": "<p>Bitte besprechen Sie mit Ihrem Vermieter, wer Ihren Nachnamen auf den Briefkasten klebt oder schreibt. Nur so bekommen Sie Briefe von uns und von anderen Stellen, zum Beispiel von der Ausländerbehörde.</p><p>Das ist sehr wichtig: Sonst wird Ihre Post zurückgeschickt.</p>"
+      }
+    },
+    {
+      "id": "bamf-post",
+      "groups": ["asyl"],
+      "title": { "de": "Post vom BAMF: Ihr Asylverfahren", "uk": "Листи від BAMF: ваша процедура надання притулку", "en": "Letters from the BAMF: your asylum procedure", "ar": "رسائل من المكتب الاتحادي للهجرة واللاجئين (BAMF): إجراءات لجوئك" },
+      "bodyFile": "content/topics/bamf-post.{lang}.html",
+      "children": [
+        {
+          "id": "bamf-anhoerung",
+          "groups": ["asyl"],
+          "title": { "de": "Ich habe eine Einladung zur Anhörung", "uk": "Я отримав(ла) запрошення на співбесіду (Anhörung)", "en": "I have been invited to an interview (Anhörung)", "ar": "تلقيت دعوة إلى المقابلة (Anhörung)" },
+          "bodyFile": "content/topics/bamf-anhoerung.{lang}.html"
+        },
+        {
+          "id": "bamf-bescheid",
+          "groups": ["asyl"],
+          "title": { "de": "Ich habe einen Bescheid bekommen", "uk": "Я отримав(ла) рішення (Bescheid)", "en": "I have received a decision (Bescheid)", "ar": "تلقيت القرار (Bescheid)" },
+          "bodyFile": "content/topics/bamf-bescheid.{lang}.html"
+        },
+        {
+          "id": "bamf-adresse",
+          "groups": ["asyl"],
+          "title": { "de": "Ich ziehe um: Wem muss ich das sagen?", "uk": "Я переїжджаю: кому про це повідомити?", "en": "I am moving: who do I have to tell?", "ar": "سأنتقل إلى عنوان جديد: لمن يجب أن أخبر؟" },
+          "body": {
+            "de": "<p>Wenn Sie umziehen, sagen Sie Ihre neue Adresse <strong>sofort</strong>:</p><ul><li>dem BAMF</li><li>der Ausländerbehörde</li><li>dem Verwaltungsgericht, wenn Sie geklagt haben</li><li>dem Sozialamt</li></ul><p>Das BAMF schickt Briefe immer an die letzte Adresse, die es kennt. Auch wenn Sie dort nicht mehr wohnen, gilt der Brief als angekommen. So können Sie eine Frist verpassen.</p><p>Fragen Sie vor einem Umzug die Ausländerbehörde, ob Sie umziehen dürfen (siehe „Ausländerbehörde“).</p>"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sozialamt",
+      "groups": ["ukraine", "asyl", "duldung"],
+      "title": { "de": "Hilfe beim Sozialamt beantragen", "uk": "Подати заяву на допомогу в соцслужбі", "en": "Apply for help at the social welfare office", "ar": "طلب المساعدة من مكتب الشؤون الاجتماعية" },
+      "body": {
+        "de": "<p>Wenn Sie nicht genug eigenes Geld haben, beantragen Sie im Sozialamt Leistungen nach dem Asylbewerberleistungsgesetz. Das Geld ist für Wohnen, Essen und Kleidung. Auch Arztbesuche werden bezahlt.</p><p>Geflüchtete aus der Ukraine bekommen am Anfang Geld vom Sozialamt und später meist vom Jobcenter (siehe „Leistungen beim Jobcenter beantragen“).</p><p><strong>Wichtig:</strong> Das gilt nur, wenn Sie nicht genug eigenes Geld oder Einkommen haben.</p>"
+      },
+      "children": [
+        {
+          "id": "sozialamt-mittellos",
+          "groups": ["all"],
+          "title": { "de": "Ich habe kein oder nur sehr wenig Einkommen", "uk": "У мене немає доходу або він дуже малий", "en": "I have no or very little income", "ar": "ليس لدي دخل أو دخلي قليل جداً" },
+          "body": {
+            "de": "<p>Die Mitarbeiterinnen und Mitarbeiter des Sozialamts füllen den Antrag mit Ihnen zusammen aus. Sobald Sie unterschrieben haben, bekommen Sie einen Barscheck an der Gemeindekasse. Diesen können Sie sich bei der Volksbank Oberberg direkt neben dem Rathaus auszahlen lassen.</p>"
+          }
+        },
+        {
+          "id": "sozialamt-vermoegen",
+          "groups": ["all"],
+          "title": { "de": "Ich habe Vermögen oder arbeite", "uk": "У мене є майно або я працюю", "en": "I have savings or I work", "ar": "لدي مدخرات أو أعمل" },
+          "body": {
+            "de": "<p>Wenn Sie genug eigenes Geld haben, bekommen Sie leider keine Leistungen vom Sozialamt. Wenn Sie unsicher sind, stellen Sie trotzdem den Antrag und geben Sie Ihr Geld und Ihr Einkommen an.</p><p>Wenn Sie arbeiten, fragen Sie im Sozialamt, ob Sie trotzdem noch etwas bekommen. Mit einem Aufenthaltstitel können Sie auch andere Leistungen bekommen, zum Beispiel Kindergeld oder Wohngeld.</p>"
+          }
+        },
+        {
+          "id": "sozialamt-bezahlkarte",
+          "groups": ["asyl", "duldung"],
+          "title": { "de": "Bekomme ich eine Bezahlkarte?", "uk": "Чи отримаю я платіжну картку (Bezahlkarte)?", "en": "Will I get a payment card (Bezahlkarte)?", "ar": "هل سأحصل على بطاقة الدفع (Bezahlkarte)؟" },
+          "body": {
+            "de": "<p>In manchen Städten in Deutschland bekommen Asylsuchende ihr Geld auf eine Bezahlkarte statt auf ein Konto. In Morsbach gibt es nach unserem Stand keine Bezahlkarte.</p><p>Sie bekommen Ihr Geld deshalb weiter vom Sozialamt in Morsbach. Wie Sie es bekommen, sagt Ihnen das Sozialamt.</p>"
+          }
+        },
+        {
+          "id": "sozialamt-36-monate",
+          "groups": ["asyl", "duldung"],
+          "title": { "de": "Was ändert sich nach 36 Monaten?", "uk": "Що змінюється через 36 місяців?", "en": "What changes after 36 months?", "ar": "ما الذي يتغير بعد 36 شهراً؟" },
+          "body": {
+            "de": "<p>Wenn Sie seit 36 Monaten in Deutschland sind, bekommen Sie meistens mehr Geld vom Sozialamt. Die Leistungen sind dann ähnlich wie die Sozialhilfe. Sie bekommen dann auch eine Gesundheitskarte von einer Krankenkasse.</p><p>Das gilt nicht, wenn die Behörde meint, dass Sie Ihren Aufenthalt selbst absichtlich verlängert haben, zum Beispiel durch falsche Angaben.</p><p>Das Sozialamt prüft das. Fragen Sie nach, wenn Sie bald 36 Monate in Deutschland sind.</p>"
+          }
+        }
+      ]
+    },
+    {
+      "id": "gesundheit-asyl",
+      "groups": ["asyl", "duldung"],
+      "title": { "de": "Zum Arzt mit Krankenschein", "uk": "До лікаря з направленням на лікування (Krankenschein)", "en": "Seeing a doctor with a treatment voucher (Krankenschein)", "ar": "زيارة الطبيب بورقة العلاج (Krankenschein)" },
+      "bodyFile": "content/topics/gesundheit-asyl.{lang}.html"
+    },
+    {
+      "id": "auslaenderbehoerde",
+      "groups": ["ukraine"],
+      "title": { "de": "Einladung von der Ausländerbehörde", "uk": "Запрошення від відомства у справах іноземців", "en": "Invitation from the immigration office", "ar": "دعوة من مكتب شؤون الأجانب" },
+      "bodyFile": "content/topics/auslaenderbehoerde.{lang}.html",
+      "children": [
+        {
+          "id": "auslaenderbehoerde-drittstaatler",
+          "groups": ["ukraine"],
+          "title": { "de": "Ich bin aus der Ukraine geflüchtet, habe aber keine ukrainische Staatsangehörigkeit", "uk": "Я втік(ла) з України, але не маю українського громадянства", "en": "I fled Ukraine but am not a Ukrainian citizen", "ar": "فررت من أوكرانيا لكنني لا أحمل الجنسية الأوكرانية" },
+          "body": {
+            "de": "<p>Wenn Sie in der Ukraine einen unbefristeten Aufenthaltstitel hatten und am 24. Februar 2022 in der Ukraine gelebt haben, fallen Sie wahrscheinlich auch unter § 24 Aufenthaltsgesetz. Genaueres erfahren Sie bei der Ausländerbehörde.</p>"
+          }
+        },
+        {
+          "id": "auslaenderbehoerde-beispiele",
+          "groups": ["ukraine"],
+          "title": { "de": "Beispiele: Fiktionsbescheinigung und Aufenthaltstitel", "uk": "Приклади: Fiktionsbescheinigung і дозвіл на проживання", "en": "Examples: Fiktionsbescheinigung and residence permit", "ar": "أمثلة: Fiktionsbescheinigung وتصريح الإقامة" },
+          "body": {
+            "de": "<p>So sehen die Dokumente aus (Bilder bei Wikimedia):</p><ul><li><a href='https://commons.wikimedia.org/wiki/File:Fiktionsbescheinigung-Traegervordruck.jpg' target='_blank' rel='noopener'>Fiktionsbescheinigung</a></li><li><a href='https://de.wikipedia.org/wiki/Datei:Aufenthaltserlaubnis_D_2021.png' target='_blank' rel='noopener'>Aufenthaltstitel</a></li></ul>"
+          }
+        }
+      ]
+    },
+    {
+      "id": "auslaenderbehoerde-asyl",
+      "groups": ["asyl", "duldung"],
+      "title": { "de": "Ausländerbehörde: Ihr Dokument, Arbeit und Bleiberecht", "uk": "Відомство у справах іноземців: ваш документ, робота і право на перебування", "en": "Immigration office: your document, work and the right to stay", "ar": "مكتب شؤون الأجانب: وثيقتك والعمل وحق البقاء" },
+      "bodyFile": "content/topics/auslaenderbehoerde-asyl.{lang}.html",
+      "children": [
+        {
+          "id": "abh-verlaengern",
+          "groups": ["asyl", "duldung"],
+          "title": { "de": "Mein Dokument läuft bald ab", "uk": "Термін дії мого документа скоро закінчується", "en": "My document will expire soon", "ar": "صلاحية وثيقتي ستنتهي قريباً" },
+          "bodyFile": "content/topics/abh-verlaengern.{lang}.html"
+        },
+        {
+          "id": "abh-arbeitserlaubnis",
+          "groups": ["asyl", "duldung"],
+          "title": { "de": "Ich möchte arbeiten oder eine Ausbildung machen", "uk": "Я хочу працювати або пройти професійне навчання", "en": "I want to work or start vocational training", "ar": "أريد أن أعمل أو أبدأ تدريباً مهنياً" },
+          "bodyFile": "content/topics/abh-arbeitserlaubnis.{lang}.html"
+        },
+        {
+          "id": "abh-wohnsitzauflage",
+          "groups": ["asyl", "duldung"],
+          "title": { "de": "Darf ich umziehen oder verreisen?", "uk": "Чи можу я переїхати або подорожувати?", "en": "Am I allowed to move or travel?", "ar": "هل يُسمح لي بالانتقال أو السفر؟" },
+          "bodyFile": "content/topics/abh-wohnsitzauflage.{lang}.html"
+        },
+        {
+          "id": "abh-ausbildungsduldung",
+          "groups": ["asyl", "duldung"],
+          "title": { "de": "Ausbildungsduldung und Beschäftigungsduldung", "uk": "Duldung для навчання та Duldung для роботи", "en": "Duldung for training and Duldung for employment", "ar": "السماح بالبقاء من أجل التدريب المهني ومن أجل العمل" },
+          "bodyFile": "content/topics/abh-ausbildungsduldung.{lang}.html"
+        },
+        {
+          "id": "abh-bleiberecht",
+          "groups": ["asyl", "duldung"],
+          "title": { "de": "Kann ich eine Aufenthaltserlaubnis bekommen?", "uk": "Чи можу я отримати дозвіл на проживання?", "en": "Can I get a residence permit?", "ar": "هل يمكنني الحصول على تصريح إقامة؟" },
+          "bodyFile": "content/topics/abh-bleiberecht.{lang}.html"
+        }
+      ]
+    },
+    {
+      "id": "bankkonto",
+      "groups": ["all"],
+      "title": { "de": "Ein Bankkonto eröffnen", "uk": "Відкрити банківський рахунок", "en": "Open a bank account", "ar": "فتح حساب مصرفي" },
+      "bodyFile": "content/topics/bankkonto.{lang}.html",
+      "children": [
+        {
+          "id": "bankkonto-kein-pass",
+          "groups": ["all"],
+          "title": { "de": "Ich habe keinen Reisepass oder mein Pass ist abgelaufen", "uk": "У мене немає паспорта або мій паспорт прострочений", "en": "I don’t have a passport or my passport has expired", "ar": "ليس لدي جواز سفر أو انتهت صلاحية جوازي" },
+          "body": {
+            "de": "<p>Sie können trotzdem ein Basiskonto eröffnen. Dafür reicht Ihr deutsches Aufenthaltsdokument, zum Beispiel die Aufenthaltsgestattung, die Duldung oder der Aufenthaltstitel. Wenn die Bank das ablehnt, sagen Sie, dass Sie ein Basiskonto möchten.</p><p>Geflüchtete aus der Ukraine: Wenn Ihr Reisepass bald abläuft, versuchen Sie, ihn bei der ukrainischen Botschaft oder einem ukrainischen Konsulat verlängern zu lassen.</p>"
+          }
+        }
+      ]
+    },
+    {
+      "id": "jobcenter",
+      "groups": ["ukraine", "erlaubnis"],
+      "title": { "de": "Leistungen beim Jobcenter beantragen", "uk": "Подати заяву на допомогу в Jobcenter", "en": "Apply for benefits at the Jobcenter", "ar": "طلب المساعدات من مركز العمل (Jobcenter)" },
+      "bodyFile": "content/topics/jobcenter.{lang}.html",
+      "children": [
+        {
+          "id": "jobcenter-kontakt",
+          "groups": ["all"],
+          "title": { "de": "So erreichen Sie das Jobcenter", "uk": "Як зв'язатися з Jobcenter", "en": "How to contact the Jobcenter", "ar": "كيف تتواصل مع مركز العمل" },
+          "bodyFile": "content/topics/jobcenter-kontakt.{lang}.html"
+        },
+        {
+          "id": "jobcenter-formular",
+          "groups": ["all"],
+          "title": { "de": "Antragsformular", "uk": "Бланк заяви", "en": "Application form", "ar": "استمارة الطلب" },
+          "body": {
+            "de": "<p><a href='https://www.arbeitsagentur.de/datei/antrag-sgb2_ba042689.pdf' target='_blank' rel='noopener'>Hauptantrag (PDF)</a></p><p>Sie können den Antrag auch online über <a href='https://www.jobcenter-oberberg.de/jobcenterdigital/' target='_blank' rel='noopener'>jobcenter.digital</a> stellen.</p>"
+          }
+        },
+        {
+          "id": "krankenkasse",
+          "groups": ["all"],
+          "title": { "de": "Eine Krankenkasse aussuchen", "uk": "Обрати медичну страхову касу", "en": "Choose a health insurance fund", "ar": "اختيار صندوق التأمين الصحي" },
+          "body": {
+            "de": "<p>In Deutschland können Sie Ihre Krankenkasse frei wählen. Das Jobcenter fragt Sie, bei welcher gesetzlichen Krankenkasse Sie versichert sein möchten. Es gibt sehr viele Krankenkassen, aber nur wenige haben ein Büro in der Nähe von Morsbach, zum Beispiel die AOK Rheinland/Hamburg.</p><p>Wenn Sie sich entschieden haben, füllen Sie bei der Krankenkasse eine Mitgliedserklärung für sich und Ihre Familie aus. Diese Krankenkasse geben Sie auch im Antrag beim Jobcenter an.</p>"
+          }
+        },
+        {
+          "id": "jobcenter-rente",
+          "groups": ["ukraine"],
+          "title": { "de": "Ich bekomme eine Altersrente aus der Ukraine", "uk": "Я отримую пенсію за віком з України", "en": "I receive an old-age pension from Ukraine", "ar": "أتقاضى معاشاً تقاعدياً من أوكرانيا" },
+          "body": {
+            "de": "<p>Wenn Sie eine Altersrente aus der Ukraine bekommen, haben Sie keinen Anspruch auf Leistungen vom Jobcenter. Dann stellen Sie einen Antrag auf Grundsicherung im Sozialamt in Morsbach.</p><p>Sagen Sie dort, wie hoch Ihre ukrainische Rente ist und ob Sie in Deutschland an das Geld kommen. Wenn ja, wird der Betrag von der Grundsicherung abgezogen.</p>"
+          }
+        }
+      ]
+    },
+    {
+      "id": "leistungen",
+      "groups": ["ukraine", "erlaubnis"],
+      "title": { "de": "Weitere Leistungen beantragen", "uk": "Подати заяву на інші виплати", "en": "Apply for other benefits", "ar": "طلب مساعدات أخرى" },
+      "body": {
+        "de": "<p>Diese Leistungen können Sie bekommen, wenn Sie einen gültigen Aufenthaltstitel haben.</p><p>Manche dieser Leistungen zählt das Jobcenter als Einkommen. Dann bekommen Sie vom Jobcenter entsprechend weniger. Das steht jeweils dabei.</p>"
+      },
+      "children": [
+        {
+          "id": "kindergeld",
+          "groups": ["all"],
+          "title": { "de": "Kindergeld und Kinderzuschlag", "uk": "Допомога на дітей (Kindergeld) і доплата на дитину (Kinderzuschlag)", "en": "Child benefit and child supplement", "ar": "إعانة الأطفال (Kindergeld) والإعانة الإضافية للأطفال (Kinderzuschlag)" },
+          "bodyFile": "content/topics/kindergeld.{lang}.html"
+        },
+        {
+          "id": "elterngeld",
+          "groups": ["all"],
+          "title": { "de": "Elterngeld", "uk": "Батьківська допомога (Elterngeld)", "en": "Parental allowance (Elterngeld)", "ar": "إعانة الوالدين (Elterngeld)" },
+          "body": {
+            "de": "<p>Elterngeld bekommen Sie, wenn Sie nach der Geburt Ihr Kind betreuen. Wie lange und wie viel Sie bekommen, hängt von Ihrer persönlichen Situation ab.</p><p>Sie beantragen das Elterngeld bei der Elterngeldstelle des Oberbergischen Kreises. Das Jobcenter zählt Elterngeld als Einkommen. Sie bekommen dann vom Jobcenter weniger.</p>"
+          }
+        },
+        {
+          "id": "unterhaltsvorschuss",
+          "groups": ["all"],
+          "title": { "de": "Unterhaltsvorschuss für Alleinerziehende", "uk": "Аванс аліментів для одиноких батьків (Unterhaltsvorschuss)", "en": "Maintenance advance for single parents", "ar": "سلفة النفقة للوالد الوحيد (Unterhaltsvorschuss)" },
+          "body": {
+            "de": "<p>Unterhaltsvorschuss bekommen Alleinerziehende, wenn der andere Elternteil kein Geld für das Kind zahlt. Die Höhe hängt vom Alter des Kindes ab.</p><p>Sie beantragen ihn bei der Unterhaltsvorschussstelle des Oberbergischen Kreises. Das Jobcenter zählt Unterhaltsvorschuss als Einkommen. Sie bekommen dann vom Jobcenter weniger.</p>"
+          }
+        },
+        {
+          "id": "wohngeld",
+          "groups": ["all"],
+          "title": { "de": "Wohngeld", "uk": "Допомога на житло (Wohngeld)", "en": "Housing benefit (Wohngeld)", "ar": "إعانة السكن (Wohngeld)" },
+          "body": {
+            "de": "<p>Wohngeld ist ein Zuschuss zur Miete für Menschen mit kleinem eigenem Einkommen, zum Beispiel aus Arbeit oder Rente. Wer Grundsicherungsgeld, Sozialhilfe oder Asylbewerberleistungen bekommt, bekommt kein Wohngeld. Die Höhe hängt von Ihrem Einkommen, der Miete und der Größe Ihrer Familie ab.</p><p>Sie beantragen Wohngeld bei der Wohngeldstelle der Gemeinde Morsbach. Mehr Informationen: <a href='https://www.mhkbd.nrw/themenportal/wohngeld' target='_blank' rel='noopener'>Wohngeld in NRW</a></p>"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kinder",
+      "groups": ["all"],
+      "title": { "de": "Kinder für Kindergarten und Schule anmelden", "uk": "Записати дітей до дитсадка та школи", "en": "Register children for kindergarten and school", "ar": "تسجيل الأطفال في الروضة والمدرسة" },
+      "children": [
+        {
+          "id": "kita",
+          "groups": ["all"],
+          "title": { "de": "Ich brauche einen Kindergartenplatz", "uk": "Мені потрібне місце в дитсадку", "en": "I need a kindergarten place", "ar": "أحتاج إلى مكان في الروضة" },
+          "body": {
+            "de": "<p>Kindergartenplätze sind knapp. Normalerweise melden Eltern ihre Kinder schon ein Jahr vorher an, und in beliebten Kindergärten gibt es lange Wartelisten. Manchmal werden aber Plätze frei.</p><p>Freie Plätze finden Sie am besten auf der Plattform <a href='https://portal.little-bird.de/Suche/Morsbach' target='_blank' rel='noopener'>Little Bird</a>.</p><p>Es lohnt sich auch, direkt bei einem Kindergarten nach einem Platz zu fragen.</p>"
+          }
+        },
+        {
+          "id": "schule",
+          "groups": ["all"],
+          "title": { "de": "Mein Kind muss zur Schule gehen", "uk": "Моя дитина має ходити до школи", "en": "My child has to go to school", "ar": "يجب على طفلي الذهاب إلى المدرسة" },
+          "body": {
+            "de": "<p>In Nordrhein-Westfalen müssen alle Kinder zur Schule gehen, bis sie ihre Schulzeit abgeschlossen haben, längstens bis 18 Jahre. Kinder, die bis zum 30. September 6 Jahre alt werden, kommen am 1. August in die Schule.</p><p>In Morsbach gibt es eine Grundschule mit drei Standorten und eine weiterführende Schule bis zur 10. Klasse.</p><p>Informationen zum deutschen Schulsystem in vielen Sprachen: <a href='https://handbookgermany.de/de/school' target='_blank' rel='noopener'>Handbook Germany</a></p>"
+          },
+          "children": [
+            {
+              "id": "schule-anmelden",
+              "groups": ["all"],
+              "title": { "de": "Wie melde ich mein Kind an der Schule an?", "uk": "Як записати дитину до школи?", "en": "How do I register my child at school?", "ar": "كيف أسجل طفلي في المدرسة؟" },
+              "bodyFile": "content/topics/schule-anmelden.{lang}.html"
+            },
+            {
+              "id": "schule-noten",
+              "groups": ["all"],
+              "title": { "de": "Bekommt mein Kind an der deutschen Schule Noten?", "uk": "Чи отримує моя дитина оцінки в німецькій школі?", "en": "Does my child get grades at a German school?", "ar": "هل يحصل طفلي على علامات في المدرسة الألمانية؟" },
+              "body": {
+                "de": "<p>Ihr Kind hat Zeit, um Deutsch zu lernen. In den ersten zwei Jahren muss es meistens keine Noten bekommen. Das entscheidet die Schule. Fragen Sie dort, wie sie es macht.</p>"
+              }
+            },
+            {
+              "id": "schule-ukraine-online",
+              "groups": ["ukraine"],
+              "title": { "de": "Kann mein Kind stattdessen die ukrainische Online-Schule besuchen?", "uk": "Чи може моя дитина замість цього навчатися в українській онлайн-школі?", "en": "Can my child attend the Ukrainian online school instead?", "ar": "هل يمكن لطفلي الدراسة في المدرسة الأوكرانية عبر الإنترنت بدلاً من ذلك؟" },
+              "body": {
+                "de": "<p>In Deutschland hat die deutsche Schule Vorrang. Den ukrainischen Online-Unterricht kann Ihr Kind nur außerhalb des deutschen Unterrichts besuchen. Manche Schulen finden mit den Eltern einen Kompromiss. Deutsch zu lernen ist aber das Wichtigste.</p>"
+              }
+            },
+            {
+              "id": "schule-ukraine-abschluss",
+              "groups": ["ukraine"],
+              "title": { "de": "Mein Kind ist 16 bis 18 Jahre alt und hat schon den ukrainischen Schulabschluss", "uk": "Моїй дитині 16–18 років і вона вже має український атестат", "en": "My child is 16 to 18 and already has the Ukrainian school-leaving certificate", "ar": "عمر طفلي بين 16 و18 عاماً ولديه شهادة إتمام المدرسة الأوكرانية" },
+              "body": {
+                "de": "<p>Dann muss Ihr Kind nicht das Berufskolleg besuchen. Wenn es möchte, kann es bei einem Sprachkursträger in der Region einen Jugendintegrationskurs machen. Dafür brauchen Sie eine Verpflichtung von Ihrem Jobcenter.</p>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bildung-teilhabe",
+      "groups": ["all"],
+      "title": { "de": "Bildung und Teilhabe: Leistungen für Kinder", "uk": "Освіта та участь: допомога для дітей", "en": "Education and participation: benefits for children", "ar": "التعليم والمشاركة: مساعدات للأطفال" },
+      "bodyFile": "content/topics/bildung-teilhabe.{lang}.html"
+    },
+    {
+      "id": "integrationskurs",
+      "groups": ["ukraine", "erlaubnis"],
+      "title": { "de": "Für einen Integrationskurs anmelden", "uk": "Записатися на інтеграційний курс", "en": "Sign up for an integration course", "ar": "التسجيل في دورة الاندماج" },
+      "body": {
+        "de": "<p>Wenn Sie noch kein Deutsch sprechen, verpflichtet Sie das Jobcenter, Deutsch zu lernen. Mit dieser Verpflichtung melden Sie sich bei einem Sprachkursträger in der Region für einen Integrationskurs an.</p><p>Zurzeit gibt es nur wenige Plätze. Seit Ende Juli 2026 können Geflüchtete aus der Ukraine wieder bevorzugt auch freiwillig teilnehmen, also ohne Verpflichtung vom Jobcenter. Fragen Sie beim Kursträger nach. Es kann ein paar Monate dauern, bis Ihr Kurs beginnt.</p><p>Welche Kursträger in der Nähe Plätze haben, sagt Ihnen das Jobcenter.</p>"
+      }
+    },
+    {
+      "id": "deutsch-lernen",
+      "groups": ["asyl", "duldung"],
+      "title": { "de": "Deutsch lernen ohne Jobcenter", "uk": "Вивчати німецьку без Jobcenter", "en": "Learning German without the Jobcenter", "ar": "تعلّم اللغة الألمانية دون مركز العمل (Jobcenter)" },
+      "bodyFile": "content/topics/deutsch-lernen.{lang}.html"
+    },
+    {
+      "id": "arbeit",
+      "groups": ["all"],
+      "title": { "de": "Arbeit finden", "uk": "Знайти роботу", "en": "Find work", "ar": "إيجاد عمل" },
+      "children": [
+        {
+          "id": "arbeit-erlaubnis",
+          "groups": ["all"],
+          "title": { "de": "Darf ich in Deutschland arbeiten?", "uk": "Чи можу я працювати в Німеччині?", "en": "Am I allowed to work in Germany?", "ar": "هل يُسمح لي بالعمل في ألمانيا؟" },
+          "bodyFile": "content/topics/arbeit-erlaubnis.{lang}.html"
+        },
+        {
+          "id": "arbeit-leistungen",
+          "groups": ["ukraine", "erlaubnis"],
+          "title": { "de": "Bekomme ich weiter Leistungen, wenn ich arbeite?", "uk": "Чи отримуватиму я виплати, якщо працюватиму?", "en": "Will I still get benefits if I work?", "ar": "هل سأستمر في الحصول على المساعدات إذا عملت؟" },
+          "body": {
+            "de": "<p>Das hängt von Ihrem Einkommen ab. Lassen Sie am besten vom Jobcenter prüfen, ob Sie noch Geld bekommen. Auch wenn Sie kein Grundsicherungsgeld mehr bekommen, können Sie vielleicht andere Leistungen bekommen, zum Beispiel Wohngeld oder Kinderzuschlag.</p>"
+          }
+        },
+        {
+          "id": "mindestlohn",
+          "groups": ["all"],
+          "title": { "de": "Wie hoch ist der Mindestlohn?", "uk": "Яка мінімальна зарплата?", "en": "How high is the minimum wage?", "ar": "كم يبلغ الحد الأدنى للأجور؟" },
+          "body": {
+            "de": "<p>Der Mindestlohn liegt 2026 bei 13,90 € brutto pro Stunde. Ab dem 1. Januar 2027 steigt er auf 14,60 € brutto pro Stunde.</p>"
+          }
+        },
+        {
+          "id": "kuendigung",
+          "groups": ["all"],
+          "title": { "de": "Kündigungsfristen und Arbeitslosengeld", "uk": "Строки звільнення та допомога з безробіття", "en": "Notice periods and unemployment benefit", "ar": "مهل إنهاء العمل وإعانة البطالة" },
+          "bodyFile": "content/topics/kuendigung.{lang}.html"
+        },
+        {
+          "id": "arbeit-finden",
+          "groups": ["all"],
+          "title": { "de": "Wo finde ich Arbeit, auch mit wenig Deutsch?", "uk": "Де знайти роботу, навіть з низьким рівнем німецької?", "en": "Where can I find work, even with little German?", "ar": "أين أجد عملاً حتى مع القليل من الألمانية؟" },
+          "body": {
+            "de": "<p>Ohne Deutschkenntnisse ist es sehr schwer, Arbeit zu finden. Fragen Sie beim Jobcenter nach einem Deutschkurs. Mit Aufenthaltsgestattung oder Duldung lesen Sie „Deutsch lernen ohne Jobcenter“. Wenn Sie trotzdem schon arbeiten möchten: Bei Pflegediensten und Fabriken in der Region gibt es Stellen, für die wenig Deutsch reicht.</p>"
+          }
+        }
+      ]
+    },
+    {
+      "id": "beratung",
+      "groups": ["all"],
+      "title": { "de": "Kostenlose Beratung und Hilfe", "uk": "Безкоштовні консультації та допомога", "en": "Free advice and support", "ar": "استشارات ومساعدة مجانية" },
+      "body": {
+        "de": "<p>Es gibt Beratungsstellen, die Ihnen kostenlos helfen, zum Beispiel bei Briefen von Ämtern, beim Asylverfahren, bei der Arbeitserlaubnis oder bei Fragen zum Geld. Die Beratung ist vertraulich. Die Beratungsstellen arbeiten nicht für die Ausländerbehörde oder das BAMF.</p><p>Vereinbaren Sie am besten vorher einen Termin. Bringen Sie alle wichtigen Briefe und Ihr Dokument mit. Wenn nötig, gibt es eine Dolmetscherin oder einen Dolmetscher.</p><p><strong>Bei Fristen</strong>, zum Beispiel nach einer Ablehnung durch das BAMF: Rufen Sie sofort an und sagen Sie, dass es eilig ist.</p>"
+      },
+      "children": [
+        {
+          "id": "beratung-fluechtlinge",
+          "groups": ["asyl", "duldung"],
+          "title": { "de": "Flüchtlingsberatung: Hilfe beim Asylverfahren und bei Duldung", "uk": "Консультації для біженців: допомога з процедурою притулку та Duldung", "en": "Refugee counselling: help with the asylum procedure and Duldung", "ar": "استشارات اللاجئين: المساعدة في إجراءات اللجوء ووضع Duldung" },
+          "bodyFile": "content/topics/beratung-fluechtlinge.{lang}.html"
+        },
+        {
+          "id": "beratung-case-management",
+          "groups": ["all"],
+          "title": { "de": "Persönliche Begleitung in Morsbach", "uk": "Особистий супровід у Морсбаху", "en": "Personal support in Morsbach", "ar": "مرافقة شخصية في مورسباخ" },
+          "body": {
+            "de": "<p>Beim Kommunalen Integrationsmanagement (KIM) begleitet Sie eine feste Ansprechperson über längere Zeit, zum Beispiel bei Ämtern, Wohnung, Schule oder Arbeit. Das Angebot ist kostenlos, freiwillig und vertraulich.</p><p><strong>In Morsbach:</strong> Uwe Schmidt (Caritas), Rathaus Morsbach, Bahnhofstraße 2<br>Telefon: <a href='tel:+492294699362'>02294 699-362</a></p><p><strong>In Waldbröl:</strong> Kristina Schüttler (Diakonie), Rathaus Waldbröl, Nümbrechter Straße 19<br>Telefon: <a href='tel:+49229185242'>02291 85242</a></p>"
+          }
+        },
+        {
+          "id": "beratung-weitere",
+          "groups": ["all"],
+          "title": { "de": "Weitere Beratung: junge Menschen, Erwachsene, seelische Belastung", "uk": "Інші консультації: молодь, дорослі, психологічне навантаження", "en": "More advice: young people, adults, emotional stress", "ar": "استشارات أخرى: الشباب والبالغون والضغط النفسي" },
+          "bodyFile": "content/topics/beratung-weitere.{lang}.html"
+        }
+      ]
+    },
+    {
+      "id": "notfall-arzt",
+      "section": "info",
+      "groups": ["all"],
+      "title": { "de": "Notfall und Arztbesuch", "uk": "Екстрена допомога та візит до лікаря", "en": "Emergencies and seeing a doctor", "ar": "الطوارئ وزيارة الطبيب" },
+      "bodyFile": "content/topics/notfall-arzt.{lang}.html"
+    },
+    {
+      "id": "rundfunkbeitrag",
+      "section": "info",
+      "groups": ["all"],
+      "title": { "de": "Rundfunkbeitrag: Was ist das und wer muss ihn bezahlen?", "uk": "Внесок на мовлення (Rundfunkbeitrag): що це і хто має платити?", "en": "Broadcasting fee (Rundfunkbeitrag): what is it and who has to pay?", "ar": "رسوم البث (Rundfunkbeitrag): ما هي ومن يجب أن يدفعها؟" },
+      "bodyFile": "content/topics/rundfunkbeitrag.{lang}.html"
+    },
+    {
+      "id": "abfall",
+      "section": "info",
+      "groups": ["all"],
+      "title": { "de": "Richtige Abfallsortierung", "uk": "Правильне сортування сміття", "en": "Sorting your waste correctly", "ar": "فرز النفايات بشكل صحيح" },
+      "bodyFile": "content/topics/abfall.{lang}.html"
+    },
+    {
+      "id": "umzug",
+      "section": "info",
+      "groups": ["all"],
+      "title": { "de": "Umzug", "uk": "Переїзд", "en": "Moving house", "ar": "الانتقال إلى سكن جديد" },
+      "bodyFile": "content/topics/umzug.{lang}.html"
+    },
+    {
+      "id": "deutschlandticket",
+      "section": "info",
+      "groups": ["all"],
+      "title": { "de": "Bus und Bahn: das Deutschlandticket", "uk": "Автобус і поїзд: Deutschlandticket", "en": "Bus and train: the Deutschlandticket", "ar": "الحافلة والقطار: تذكرة ألمانيا (Deutschlandticket)" },
+      "bodyFile": "content/topics/deutschlandticket.{lang}.html"
+    },
+    {
+      "id": "geldkarte",
+      "section": "info",
+      "groups": ["all"],
+      "title": { "de": "Umgang mit der Geldkarte einer Bank oder Sparkasse", "uk": "Як користуватися банківською карткою", "en": "Using your bank card", "ar": "استخدام البطاقة المصرفية" },
+      "bodyFile": "content/topics/geldkarte.{lang}.html"
+    },
+    {
+      "id": "uebersetzung",
+      "section": "info",
+      "groups": ["all"],
+      "title": { "de": "Übersetzungsprogramme", "uk": "Програми для перекладу", "en": "Translation apps", "ar": "برامج الترجمة" },
+      "bodyFile": "content/topics/uebersetzung.{lang}.html"
+    }
+  ]
+}
